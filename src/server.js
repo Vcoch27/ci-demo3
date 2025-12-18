@@ -15,7 +15,7 @@ const html = `<!doctype html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>CI Demo 2</title>
+  <title>CI Demo 3</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
@@ -119,7 +119,7 @@ const html = `<!doctype html>
 <body>
   <div class="container">
     <div class="badge">🚀 LIVE</div>
-    <h1>CI Demo 2</h1>
+    <h1>CI Demo 3</h1>
     <p class="subtitle">Automated CI/CD Deployment System</p>
 
     <div class="info-grid">
@@ -168,7 +168,7 @@ http
     }
 
     if (url.pathname === '/health') {
-      return send(res, 200, 'OK - CI Demo 2 is running!\n', 'text/plain; charset=utf-8');
+      return send(res, 200, 'OK - CI Demo 3 nha is running!\n', 'text/plain; charset=utf-8');
     }
 
     if (url.pathname === '/api/info') {
