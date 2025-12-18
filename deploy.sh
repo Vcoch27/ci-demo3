@@ -17,7 +17,7 @@ npm ci || npm install
 
 # Restart PM2
 echo "[deploy.sh] Restarting PM2..."
-pm2 restart ci-demo2 || pm2 start src/server.js --name ci-demo3 --watch=false
+pm2 restart ci-demo3 || pm2 start src/server.js --name ci-demo3 --watch=false
 pm2 save
 
 echo "[deploy.sh] ✓ Deploy completed successfully!"
