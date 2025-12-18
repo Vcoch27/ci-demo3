@@ -118,7 +118,7 @@ const html = `<!doctype html>
 </head>
 <body>
   <div class="container">
-    <div class="badge">🚀 LIVE</div>
+    <div class="badge">🚀ssss LIVE</div>
     <h1>CI Demo 3</h1>
     <p class="subtitle">Automated CI/CD Deployment System</p>
 
